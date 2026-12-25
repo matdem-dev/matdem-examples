@@ -1,0 +1,23 @@
+%run the code to test all the examples
+clear
+MatDEMfile('examples2026/user_CoalCrush1.m');
+MatDEMfile('examples2026/user_CoalCrush2.m');
+MatDEMfile('examples2026/user_CoalCrush3.m');
+MatDEMfile('examples2026/user_Conveyer1.m');
+MatDEMfile('examples2026/user_Conveyer2.m');
+MatDEMfile('examples2026/user_Conveyer3.m');
+MatDEMfile('examples2026/user_CurvedStrikeSlip1.m');
+MatDEMfile('examples2026/user_CurvedStrikeSlip2.m');
+MatDEMfile('examples2026/user_CurvedStrikeSlip3.m');
+MatDEMfile('examples2026/user_LaserRock1.m');
+MatDEMfile('examples2026/user_LaserRock2.m');
+MatDEMfile('examples2026/user_LaserRock3.m');
+MatDEMfile('examples2026/user_NappeStructure1.m');
+MatDEMfile('examples2026/user_NappeStructure2.m');
+MatDEMfile('examples2026/user_NappeStructure3.m');
+MatDEMfile('examples2026/user_pkSlope1.m');
+MatDEMfile('examples2026/user_pkSlope2.m');
+MatDEMfile('examples2026/CO2Fracturing1.m');
+MatDEMfile('examples2026/CO2Fracturing2.m');
+MatDEMfile('examples2026/CO2Fracturing3.m');
+MatDEMfile('examples2026/CO2Fracturing4.m');
